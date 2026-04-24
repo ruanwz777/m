@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Menu PS2</title>
+<style>
+body {
+    background: black;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+h1 {
+    color: cyan;
+}
+.game {
+    margin: 10px;
+    padding: 10px;
+    border: 2px solid white;
+    cursor: pointer;
+}
+.game:hover {
+    background: gray;
+}
+</style>
+</head>
+<body>
+
+<h1>🎮 Jogos de PS2</h1>
+
+<div class="game" onclick="abrirJogo('GTA San Andreas')">GTA San Andreas</div>
+<div class="game" onclick="abrirJogo('God of War')">God of War</div>
+<div class="game" onclick="abrirJogo('Resident Evil 4')">Resident Evil 4</div>
+<div class="game" onclick="abrirJogo('Shadow of the Colossus')">Shadow of the Colossus</div>
+
+<script>
+function abrirJogo(nome) {
+    alert("Iniciando " + nome + "...");
+}
+</script>
+
+</body>
+</html>
